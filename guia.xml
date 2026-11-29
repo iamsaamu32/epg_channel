@@ -22,48 +22,6 @@
 <channel id="ENT Life">
 <display-name lang="es">ENT Life</display-name>
 </channel>
-<programme start="20261129025850 +0000" stop="20261129031015 +0000" channel="ENT Channel">
-  <title lang="es">Smiling Friends</title>
-  <desc lang="es">Allan tiene la tarea de encontrar más sujetapapeles para la oficina. *Te escupe*</desc>
-</programme>
-
-
-<programme start="20261129031015 +0000" stop="20261129032917 +0000" channel="ENT Channel">
-  <title lang="es">Smiling Friends</title>
-  <desc lang="es">DESCARGO DE RESPONSABILIDAD: Solo un aviso - este es el episodio más aterrador de cualquier caricatura que jamás se haya creado.</desc>
-</programme>
-
-
-<programme start="20261129032917 +0000" stop="20261129040350 +0000" channel="ENT Channel">
-  <title lang="es">El asombroso circo digital</title>
-  <desc lang="es">Caine prepara al grupo para un juego brutal, en el que deben trabajar en parejas para buscar armas y sobrevivir a tres «muertes» para ganar.</desc>
-</programme>
-
-
-<programme start="20261129040350 +0000" stop="20261129045205 +0000" channel="ENT Channel">
-  <title lang="es">Breaking Bad</title>
-  <desc lang="es">Tras el encuentro cercano de Jesse con la muerte, Walt acepta producir más drogas para Tuco, mientras Skyler sospecha que su hermana robó un costoso regalo para bebés.</desc>
-</programme>
-
-
-<programme start="20261129045205 +0000" stop="20261129064824 +0000" channel="ENT Channel">
-  <title lang="es">Dos Tipos Peligrosos</title>
-  <desc lang="es">En la década de 1970, en Los Ángeles, un par de detectives privados incompatibles investigan una chica desaparecida y la misteriosa muerte de una estrella porno.</desc>
-</programme>
-
-
-<programme start="20261129064824 +0000" stop="20261129090313 +0000" channel="ENT Channel">
-  <title lang="es">El Mundo Según Garp</title>
-  <desc lang="es">A struggling young writer finds his life and work dominated by his unfaithful wife and his radical feminist mother, whose best-selling manifesto turns her into a cultural icon.</desc>
-</programme>
-
-
-<programme start="20261129090313 +0000" stop="20261129110705 +0000" channel="ENT Channel">
-  <title lang="es">Piratas del Caribe 5: La Venganza de Salazar</title>
-  <desc lang="es">Inmerso en una nueva aventura, el desafortunado Capitán Jack Sparrow siente que la mala suerte se cierne sobre él con más fuerza cuando unos letales marineros fantasma, liderados por su antiguo némesis, el malvado Capitán Salazar, escapan del Triángulo de las Bermudas. La únic...</desc>
-</programme>
-
-
 <programme start="20261129110705 +0000" stop="20261129123525 +0000" channel="ENT Channel">
   <title lang="es">Austin Powers: El Agente Internacional del Misterio</title>
   <desc lang="es">Primera aventura de Austin Powers (Mike Myers), un peculiar y atractivo espía de los años sesenta, cuyo principal enemigo es el doctor Maligno (interpretado también por Myers). Tras ser ambos sometidos a un proceso de congelación, se despiertan treinta años después en una soci...</desc>
@@ -685,36 +643,6 @@
 <programme start="20261206022908 +0000" stop="20261206025836 +0000" channel="ENT Channel">
   <title lang="es">Los Simpson</title>
   <desc lang="es">Cuando el show de Gabbo causa que el programa de Krusty sea cancelado, Krusty rápidamente llega a la pobreza. Pero Bart y Lisa le ayudan a organizar un especial de regreso, con la presencia de Bette Midler, Elizabeth Taylor, Hugh Hefner, Johnny Carson, Luke Perry, los Red Hot...</desc>
-</programme>
-
-
-<programme start="20261129030124 +0000" stop="20261129044155 +0000" channel="ENT Family">
-  <title lang="es">Viceversa</title>
-  <desc lang="es">Charlie es un niño que tiene un deseo bastante peculiar: cambiarse por su padre Marshall, un ejecutivo de una empresa de juguetes. Lo malo es que su deseo se cumple, aunque padre e hijo conservan su cuerpo original: mientras Marshall permanece adulto, pero con la mente de un n...</desc>
-</programme>
-
-
-<programme start="20261129044155 +0000" stop="20261129061719 +0000" channel="ENT Family">
-  <title lang="es">Elementos</title>
-  <desc lang="es">En una ciudad en la que conviven el fuego, el agua, la tierra y el aire, una joven llena de fuego y un tipo que fluye descubrirán lo mucho que tienen en común.</desc>
-</programme>
-
-
-<programme start="20261129061719 +0000" stop="20261129075928 +0000" channel="ENT Family">
-  <title lang="es">El gran Showman</title>
-  <desc lang="es">Celebra el nacimiento del mundo del espectáculo y habla de un visionario que se levantó de la nada para crear un espectáculo que se convirtió en una sensación mundial.</desc>
-</programme>
-
-
-<programme start="20261129075928 +0000" stop="20261129093312 +0000" channel="ENT Family">
-  <title lang="es">Río</title>
-  <desc lang="es">Capturado por contrabandistas cuando era apenas una cría, un guacamayo llamado Blu nunca aprendió a volar y vive una vida feliz domesticado en Minnesota con su amiga humana, Linda. Blu se piensa que es el último de su especie, pero cuando escuchan que Jewel, una solitaria hemb...</desc>
-</programme>
-
-
-<programme start="20261129093312 +0000" stop="20261129114736 +0000" channel="ENT Family">
-  <title lang="es">Harry Potter y el prisionero de Azkaban</title>
-  <desc lang="es">Durante sus días en la escuela Hogwarts, nuevos peligros se le presentan a Harry y sus amigos. La llegada de los Dementores, seres que absorben el alma, un peligroso aliado acecha dentro de los muros del castillo y el temible mago Sirius Black escapa Azkaban.</desc>
 </programme>
 
 
@@ -1480,24 +1408,6 @@
 </programme>
 
 
-<programme start="20261129035806 +0000" stop="20261129061017 +0000" channel="ENT Extreme">
-  <title lang="es">Enemigo Público</title>
-  <desc lang="es">La vida de Robert Clayton Dean va a cambiar. Una casualidad pondrá en peligro su feliz hogar y su brillante carrera como abogado cuando hasta sus manos llega una cinta de video con las imágenes del asesinato de un miembro del Congreso de los Estados Unidos, en la que aparecen...</desc>
-</programme>
-
-
-<programme start="20261129061017 +0000" stop="20261129085805 +0000" channel="ENT Extreme">
-  <title lang="es">El resplandor</title>
-  <desc lang="es">Una familia se dirige a un hotel aislado durante el invierno donde una presencia siniestra influye en la violencia del padre, mientras que su hijo psíquico ve horribles presentimientos tanto del pasado como del futuro.</desc>
-</programme>
-
-
-<programme start="20261129085805 +0000" stop="20261129105511 +0000" channel="ENT Extreme">
-  <title lang="es">Camino a la Perdicion</title>
-  <desc lang="es">En los oscuros años de la Gran Depresión, Michael Sullivan es un asesino a sueldo que profesa una lealtad inquebrantable a su jefe, el señor Rooney, y, al mismo tiempo, un buen padre de familia. Son tiempos duros en Rock Island, donde domina la mafia irlandesa, la Ley Seca sig...</desc>
-</programme>
-
-
 <programme start="20261129105511 +0000" stop="20261129135155 +0000" channel="ENT Extreme">
   <title lang="es">El señor de los anillos: Las dos torres</title>
   <desc lang="es">La Compañía del Anillo se ha disuelto. El portador del anillo Frodo y su fiel amigo Sam se dirigen hacia Mordor para destruir el Anillo Único y acabar con el poder de Sauron. Mientras, y tras la dura batalla contra los orcos donde cayó Boromir, el hombre Aragorn, el elfo Legol...</desc>
@@ -1972,30 +1882,6 @@
 </programme>
 
 
-<programme start="20261129025953 +0000" stop="20261129052246 +0000" channel="ENT Movies">
-  <title lang="es">La caída del halcón negro</title>
-  <desc lang="es">En octubre de 1993, una unidad de élite del Ejército de Estados Unidos es enviada a Mogadiscio, la capital de Somalia, para realizar una misión en plena guerra civil. Sin embargo, lo que parecía ser una misión sencilla se convierte en una pesadilla.</desc>
-</programme>
-
-
-<programme start="20261129052246 +0000" stop="20261129072125 +0000" channel="ENT Movies">
-  <title lang="es">Amigos Intocables</title>
-  <desc lang="es">Un hombre tetraplégico y millonario contrata como cuidador a domicilio a Driss, un inmigrante de un barrio marginal recién salido de la cárcel. Aunque no parece la persona más indicada, congenian hasta forjar una amistad tan sólida como inesperada.</desc>
-</programme>
-
-
-<programme start="20261129072125 +0000" stop="20261129085940 +0000" channel="ENT Movies">
-  <title lang="es">El Juez</title>
-  <desc lang="es">Hank Palmer, un importante abogado, regresa a su hogar tras la muerte de su madre. Se entera entonces de que su padre, un juez alcohólico con quien no se trata, es sospechoso de haber cometido un crimen. Hank decide investigar el caso.</desc>
-</programme>
-
-
-<programme start="20261129085940 +0000" stop="20261129121205 +0000" channel="ENT Movies">
-  <title lang="es">Titanic</title>
-  <desc lang="es">El romance florece entre Jack Dawson y Rose DeWitt Bukater en el esplendoroso transatlántico RMS Titanic. Su amor, como el barco, desafía las olas del destino. Pero cuando el Titanic choca con el iceberg, su historia se convierte en una épica de sacrificio y supervivencia, en...</desc>
-</programme>
-
-
 <programme start="20261129121205 +0000" stop="20261129141757 +0000" channel="ENT Movies">
   <title lang="es">La guerra de las galaxias</title>
   <desc lang="es">La princesa Leia es capturada y retenida como rehén por las malvadas fuerzas imperiales en su afán por apoderarse del Imperio Galáctico. El audaz Luke Skywalker y el audaz capitán Han Solo se unen al encantador dúo de robots R2-D2 y C-3PO para rescatar a la bella princesa y re...</desc>
@@ -2467,48 +2353,6 @@
 <programme start="20261206014416 +0000" stop="20261206025958 +0000" channel="ENT Movies">
   <title lang="es">Kim Possible: Todo un drama</title>
   <desc lang="es">El Dr. Drakken tiene un nuevo y malvado plan para dominar el planeta, pro su éxito depende de encontrar el punto débil de Kim Posible. ¿Esta debilidad, tendrá algo que ver con un chico llamado Eric? Kim está totalmente distraída con la fiesta de fin de curso, mientras Ron está...</desc>
-</programme>
-
-
-<programme start="20261129025954 +0000" stop="20261129043037 +0000" channel="ENT Comedy">
-  <title lang="es">Analízate</title>
-  <desc lang="es">El mafioso Paul Vitti está de nuevo en la cárcel y va a necesitar asesoramiento serio cuando salga. Naturalmente, vuelve a su analista, el Dr. Ben Sobel en busca de ayuda y encuentra que es el propio Sobel quien necesita ayuda seria, puesto que ha heredado la práctica familiar...</desc>
-</programme>
-
-
-<programme start="20261129043037 +0000" stop="20261129060740 +0000" channel="ENT Comedy">
-  <title lang="es">Sunshine Cleaning</title>
-  <desc lang="es">Rose y Norah Lorkowski son dos hermanas en paro que encuentran una particular forma de ganarse la vida: limpiar las escenas de crimen después de que la policía haya hecho su trabajo. Durante años, Rose (Amy Adams) fue líder de las animadoras y parecía tener un futuro prometedo...</desc>
-</programme>
-
-
-<programme start="20261129060740 +0000" stop="20261129073639 +0000" channel="ENT Comedy">
-  <title lang="es">Don Jon</title>
-  <desc lang="es">Jon Martello tiene un objetivo para todo en su vida: su apartamento, su automóvil, su familia, su iglesia y, por supuesto, las mujeres. Sus amigos incluso lo llaman Don Jon debido a su capacidad para sacar "10s" todos los fines de semana sin fallar. Sin embargo, incluso las me...</desc>
-</programme>
-
-
-<programme start="20261129073639 +0000" stop="20261129085952 +0000" channel="ENT Comedy">
-  <title lang="es">A prueba de balas</title>
-  <desc lang="es">Archie Moses y Rock Keats han sido amigos y compañeros en el crimen durante demasiado tiempo como para no conocerse mutuamente. Sin embargo, durante una operación de tráfico de drogas de cierta envergadura, se descubre que Keats es un policía infiltrado y Moses acaba disparánd...</desc>
-</programme>
-
-
-<programme start="20261129085952 +0000" stop="20261129103853 +0000" channel="ENT Comedy">
-  <title lang="es">Río 2</title>
-  <desc lang="es">Es una jungla para Blu, Jewel y sus tres hijos después de que se precipitaron de Río de Janeiro a las selvas del Amazonas. Mientras Blu trata de encajar, se va de punta a punta con el vengativo Nigel, y se encuentra con el más temible adversario de todos: su suegro.</desc>
-</programme>
-
-
-<programme start="20261129103853 +0000" stop="20261129115932 +0000" channel="ENT Comedy">
-  <title lang="es">Detective por error</title>
-  <desc lang="es">Un caso de confusión de identidades obliga a un duro agente federal a unirse con un vendedor dental para lograr terminar su operación.</desc>
-</programme>
-
-
-<programme start="20261129115932 +0000" stop="20261129122809 +0000" channel="ENT Comedy">
-  <title lang="es">Dinosaurios</title>
-  <desc lang="es">Charlene siente que su familia la ignora, de modo que trata de atraer su atención ganando el talent show del colegio. Sin embargo, su creciente fama se debe a montar sobre tres jóvenes que encontró en el bosque, cuya madre los está buscando.</desc>
 </programme>
 
 
@@ -3304,54 +3148,6 @@
 </programme>
 
 
-<programme start="20261129030014 +0000" stop="20261129041305 +0000" channel="ENT Drama">
-  <title lang="es">Hermanos de Sangre</title>
-  <desc lang="es">Ilustra el estrés y la fatiga producto del combate alrededor del pueblo de Foy, en Bélgica. El episodio está narrado desde la perspectiva del sargento primero Carwood Lipton. El capitán Ronald Speirs se convierte en el nuevo CO (Commanding Officer, o en español, Capitán de la...</desc>
-</programme>
-
-
-<programme start="20261129041305 +0000" stop="20261129051219 +0000" channel="ENT Drama">
-  <title lang="es">Hermanos de Sangre</title>
-  <desc lang="es">La Compañía Easy es enviada al pueblo de Haguenau. Este episodio está contado desde la perspectiva de David Webster, un soldado miembro desde la fundación de la compañía Easy que, por no haber estado en Bastogne, era tratado como un reemplazo, y el Tte. Jones de reemplazo inte...</desc>
-</programme>
-
-
-<programme start="20261129051219 +0000" stop="20261129060121 +0000" channel="ENT Drama">
-  <title lang="es">Jack Ryan</title>
-  <desc lang="es">Jack y Mike se dirigen a un puesto avanzado misterioso y abandonado en Rusia para apoderarse del dispositivo nuclear Sokol, pero un visitante inesperado frustra sus planes. Mientras tanto, Petr busca rescatar a Alena, quien ha sido secuestrada por su propio jefe de seguridad.</desc>
-</programme>
-
-
-<programme start="20261129060121 +0000" stop="20261129065840 +0000" channel="ENT Drama">
-  <title lang="es">The Pacific</title>
-  <desc lang="es">After leaving Melbourne, the weather works against the leathernecks as Leckie falls seriously ill and Sledge gets assigned to New Britain.</desc>
-</programme>
-
-
-<programme start="20261129065840 +0000" stop="20261129074610 +0000" channel="ENT Drama">
-  <title lang="es">El Escudo</title>
-  <desc lang="es">Lem's loyalty to Vic is tested when he's interrogated by Lt. Kavanaugh and Aceveda about the Strike Team's corrupt past.</desc>
-</programme>
-
-
-<programme start="20261129074610 +0000" stop="20261129085025 +0000" channel="ENT Drama">
-  <title lang="es">Por mandato del cielo</title>
-  <desc lang="es">Pyre recurre a los líderes de la Iglesia SUD en busca de orientación.</desc>
-</programme>
-
-
-<programme start="20261129085025 +0000" stop="20261129102559 +0000" channel="ENT Drama">
-  <title lang="es">(500) días con ella</title>
-  <desc lang="es">Tom aún sigue creyendo, incluso en este cínico mundo moderno, en la noción de un amor transformador, predestinado por el cosmos y que golpea como un rayo sólo una vez. Summer no cree lo mismo, para nada. La mecha se enciende desde el primer día, cuando Tom, un arquitecto en ci...</desc>
-</programme>
-
-
-<programme start="20261129102559 +0000" stop="20261129121938 +0000" channel="ENT Drama">
-  <title lang="es">Jack Reacher: Bajo la Mira</title>
-  <desc lang="es">Cuando un pistolero toma cinco vidas con seis disparos, todas las pruebas apuntan al sospechoso bajo custodia. En el interrogatorio, el sospechoso ofrece una sola nota: "¡Obtén a Jack Reacher!" Entonces comienza una persecución extraordinaria por la verdad, enfrentando a Jack...</desc>
-</programme>
-
-
 <programme start="20261129121938 +0000" stop="20261129145717 +0000" channel="ENT Drama">
   <title lang="es">Elvis</title>
   <desc lang="es">La película explora la vida y la música de Elvis Presley a través del prisma de su relación con el coronel Tom Parker, su enigmático manager. La historia profundiza en la compleja dinámica que existía entre Presley y Parker que abarca más de 20 años, desde el ascenso de Presle...</desc>
@@ -3937,42 +3733,6 @@
 <programme start="20261206010350 +0000" stop="20261206030034 +0000" channel="ENT Drama">
   <title lang="es">Red Social</title>
   <desc lang="es">Durante una noche de otoño de 2003, el genio de la programación de computación de la Universidad de Harvard, Mark Zuckerberg, se sienta en su computadora y comienza a trabajar en una nueva idea: una red social global. A sólo seis años y 500 millones de amigos más tarde, Mark e...</desc>
-</programme>
-
-
-<programme start="20261129030027 +0000" stop="20261129044634 +0000" channel="ENT Classic">
-  <title lang="es">El Cuervo</title>
-  <desc lang="es">En Detroit, Míchigan, el músico de rock Eric Draven, es brutalmente asesinado al ser arrojado por una ventana de su departamento y su novia, Shelly Webster, que tras ser violada por varios hombres es llevada al hospital donde, unas horas después, muere también. El doble crimen...</desc>
-</programme>
-
-
-<programme start="20261129044634 +0000" stop="20261129062635 +0000" channel="ENT Classic">
-  <title lang="es">Juegos sexuales</title>
-  <desc lang="es">Kathryn  y su hermanastro Sebastian, todavía estudiantes de bachillerato en un elitista instituto de Nueva York, deciden hacer una maquiavélica apuesta. Se trata de que Sebastian, un consumado Don Juan, se acueste con Annette, una joven que quiere permanecer virgen hasta su ma...</desc>
-</programme>
-
-
-<programme start="20261129062635 +0000" stop="20261129085959 +0000" channel="ENT Classic">
-  <title lang="es">Tiempos Violentos</title>
-  <desc lang="es">Jules y Vincent, dos asesinos a sueldo con muy pocas luces, trabajan para Marsellus Wallace. Vincent le confiesa a Jules que Marsellus le ha pedido que cuide de Mia, su mujer. Jules le recomienda prudencia porque es muy peligroso sobrepasarse con la novia del jefe. Cuando lleg...</desc>
-</programme>
-
-
-<programme start="20261129085959 +0000" stop="20261129103119 +0000" channel="ENT Classic">
-  <title lang="es">La conquista del planeta de los simios</title>
-  <desc lang="es">En un mundo futurista que ha abrazado la esclavitud de los simios, César, el hijo de los difuntos simios Cornelius y Zira, sale a la superficie después de casi veinte años de esconderse de las autoridades, y se prepara para una revuelta de esclavos contra la humanidad.</desc>
-</programme>
-
-
-<programme start="20261129103119 +0000" stop="20261129115951 +0000" channel="ENT Classic">
-  <title lang="es">Las locuras de Dick y Jane</title>
-  <desc lang="es">Justo cuando están instalando una costosa piscina en casa, Dick es despedido de su bien pagado trabajo como ejecutivo, pero su mujer Jane, que es ama de casa, no se preocupa demasiado porque piensa que la situación será pasajera. Sin embargo, pronto resulta evidente que la pre...</desc>
-</programme>
-
-
-<programme start="20261129115951 +0000" stop="20261129122956 +0000" channel="ENT Classic">
-  <title lang="es">El Chavo</title>
-  <desc lang="es"></desc>
 </programme>
 
 
@@ -4645,30 +4405,6 @@
 <programme start="20261206014359 +0000" stop="20261206030103 +0000" channel="ENT Classic">
   <title lang="es">La cenicienta</title>
   <desc lang="es">Cuando la cruel madrastra de Cenicienta le impide asistir al Baile Real, recibe ayuda inesperada de los adorables ratones Gus y Jaq, y de su Hada Madrina.</desc>
-</programme>
-
-
-<programme start="20261129030221 +0000" stop="20261129053908 +0000" channel="ENT Life">
-  <title lang="es">La noche más oscura</title>
-  <desc lang="es">Tras varios años de investigación de la CIA, que incluyó torturas a prisioneros en Afganistán, y gracias sobre todo a la perserverancia y decisión de la agente especial Maya (Jessica Chastain), por fin el presidente Obama dio el visto bueno a la operación militar que acabó con...</desc>
-</programme>
-
-
-<programme start="20261129053908 +0000" stop="20261129071928 +0000" channel="ENT Life">
-  <title lang="es">Camino a la redención</title>
-  <desc lang="es">La vida de dos padres se cruza cuando uno de ellos se ve involucrado en un terrible atropello y se da a la fuga, dejando al hijo del otro muerto en la cuneta. Los dos hombres (Joaquin Phoenix y Mark Ruffalo) reaccionan de un modo inesperado.</desc>
-</programme>
-
-
-<programme start="20261129071928 +0000" stop="20261129085814 +0000" channel="ENT Life">
-  <title lang="es">¿Qué Pasó Ayer? Parte III</title>
-  <desc lang="es">Tras la inesperada muerte de su padre, Alan es llevado por sus amigos Phil, Stu y Doug a un centro especializado para que mejore. Esta vez no hay boda ni fiesta de despedida, pues que cuando estos chicos salen a la carretera, y sobre todo cuando aparece Chow… la suerte está ec...</desc>
-</programme>
-
-
-<programme start="20261129085814 +0000" stop="20261129105656 +0000" channel="ENT Life">
-  <title lang="es">Everest</title>
-  <desc lang="es">Inspirado por los acontecimientos increíbles que rodean una tentativa traidora de alcanzar la cumbre de la montaña del mundo más alta, «Everest» documenta el viaje sobrecogedor de dos expediciones diferentes desafiadas más allá de sus límites por una de las tormentas de nieve...</desc>
 </programme>
 
 
